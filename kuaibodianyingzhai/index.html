@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快播电影_宅男电影天堂网_最新电影樱桃</title>
+<meta name="description" content="快播电影与宅男电影天堂网最新电影整理，带来樱桃等热门影视资源、更新资讯、选片指南与观看体验解析。">
+<meta name="keywords" content="快播电影,宅男电影天堂网,最新电影,樱桃,影视资源,电影更新">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="快播电影_宅男电影天堂网_最新电影樱桃">
+<meta property="og:description" content="围绕快播电影与宅男电影天堂网最新电影，整理樱桃主题影片、片单推荐、更新追踪与选片技巧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e24a5b;
+  --brand-dark:#b62d40;
+  --brand-soft:#fff0f2;
+  --ink:#1c1f2a;
+  --ink-soft:#555b6e;
+  --line:#e7e9f1;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#3b5bdb;
+  --ok:#138a5b;
+  --warn:#c17c08;
+  --shadow:0 14px 40px rgba(28,31,42,.08);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fff 0%,var(--bg) 38%,#fff 100%);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid rgba(59,91,219,.35);outline-offset:2px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.08rem;letter-spacing:-.02em;white-space:nowrap}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#ff7a59);color:#fff;font-size:1rem;
+  box-shadow:0 8px 20px rgba(226,74,91,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.55rem .78rem;border-radius:10px;color:var(--ink-soft);font-size:.93rem;font-weight:600;
+  transition:.2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;width:42px;height:42px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;border-radius:2px;transition:.2s}
+.search-form{display:flex;align-items:center;gap:.4rem;margin-left:.5rem}
+.search-form input{
+  width:170px;border:1px solid var(--line);border-radius:999px;padding:.55rem .9rem;
+  background:#fff;color:var(--ink);transition:.2s;
+}
+.search-form input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(226,74,91,.12);outline:none}
+.search-form button{
+  border:0;border-radius:999px;padding:.55rem .9rem;background:var(--ink);color:#fff;cursor:pointer;
+  font-weight:700;transition:.2s;
+}
+.search-form button:hover{background:var(--brand)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.4rem 0 3rem}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(226,74,91,.14),transparent 32%),
+    radial-gradient(circle at 86% 28%,rgba(59,91,219,.13),transparent 30%);
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid rgba(226,74,91,.2);padding:.38rem .85rem;border-radius:999px;font-weight:800;font-size:.83rem;
+}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.16;letter-spacing:-.04em;margin:1rem 0}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:1.07rem;color:var(--ink-soft);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 .9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:12px;
+  padding:.78rem 1.1rem;font-weight:800;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(226,74,91,.24)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem}
+.stat strong{display:block;font-size:1.3rem;line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;padding:1rem;box-shadow:var(--shadow);
+  transform:rotate(.7deg);transition:.35s ease;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px)}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:.95rem .4rem .3rem}
+.hero-card h2{font-size:1.1rem;margin:.2rem 0 .4rem}
+.hero-card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.55rem;color:var(--ink-soft);font-size:.82rem;margin-top:.7rem}
+.pill{background:#f1f3f9;border:1px solid var(--line);border-radius:999px;padding:.18rem .55rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.55rem,3.4vw,2.2rem);line-height:1.25;margin:0;letter-spacing:-.03em}
+.section-head p{margin:.35rem 0 0;color:var(--ink-soft);max-width:66ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.46rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Filter + grid */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.75rem;margin-bottom:1.3rem;
+}
+.filter-bar label{font-size:.88rem;font-weight:800;color:var(--ink-soft)}
+.filter-bar input{min-width:210px;flex:1;border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem}
+.filter-bar select{border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;background:#fff;color:var(--ink)}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 18px rgba(28,31,42,.04);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(226,74,91,.32)}
+.card-img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dfe3ee}
+.card-body{padding:1rem 1rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;line-height:1.4;margin:.1rem 0 .45rem}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:0 0 .85rem;flex:1}
+.card-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:auto}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .68rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.active{background:#eef1ff;border-color:var(--accent);color:var(--accent)}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.25;margin-top:0}
+.split p{color:var(--ink-soft)}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start}
+.checklist li::before{content:"✓";flex:0 0 24px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);font-weight:900;font-size:.8rem;margin-top:.15rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step-num{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:900}
+.step h3{font-size:1rem;margin:.7rem 0 .35rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:800;cursor:pointer;color:var(--ink);
+}
+.faq-q span:last-child{font-size:1.2rem;color:var(--brand);transition:.2s}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Notice & CTA */
+.notice{
+  background:linear-gradient(135deg,#1c1f2a,#2d3245);color:#fff;border-radius:24px;padding:2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+.notice h2{margin-top:0;color:#fff}
+.notice p{color:rgba(255,255,255,.78)}
+.notice-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.notice .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+.notice .btn-primary{background:var(--brand);box-shadow:none}
+
+/* Comments / extra */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.editor{display:grid;gap:.7rem}
+.editor input,.editor textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.75rem;background:#fff;color:var(--ink);
+}
+.editor textarea{min-height:96px;resize:vertical}
+.comment-list{display:grid;gap:.8rem;margin-top:1rem}
+.comment{border-top:1px solid var(--line);padding-top:.8rem}
+.comment:first-child{border-top:0;padding-top:0}
+.comment strong{display:block;font-size:.92rem}
+.comment p{margin:.2rem 0;color:var(--ink-soft);font-size:.9rem}
+.comment small{color:#8a90a3}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.72rem 1rem;border-radius:12px;font-size:.9rem;font-weight:700;
+  z-index:99;transition:.25s ease;box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(226,74,91,.3);
+  opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:2.6rem 0 1.4rem;background:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+footer h3{font-size:.96rem;margin:0 0 .7rem}
+footer p{color:var(--ink-soft);font-size:.9rem;margin:.3rem 0}
+footer a{color:var(--ink-soft);font-size:.9rem;display:block;padding:.2rem 0;transition:.2s}
+footer a:hover{color:var(--brand-dark)}
+.footer-bottom{border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8a90a3;font-size:.84rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.notice{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .search-form input{width:140px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav{
+    display:none;width:100%;margin-left:0;flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.5rem 0 .7rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;background:#fff}
+  .search-form{width:100%;margin:.35rem 0 0;display:none}
+  .nav.open .search-form{display:flex}
+  .search-form input{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0}
+  .section-head{flex-direction:column;align-items:flex-start}
+  .filter-bar{align-items:stretch}
+  .filter-bar input,.filter-bar select{width:100%}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .notice{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"快播电影",
+  "alternateName":"宅男电影天堂网最新电影樱桃",
+  "url":"https://example.com/",
+  "description":"围绕快播电影与宅男电影天堂网最新电影，整理樱桃主题影片、片单推荐、更新追踪与选片技巧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="快播电影首页">
+      <span class="logo-mark">快</span>
+      <span>快播电影</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#featured">精选片单</a>
+      <a href="#guide">选片指南</a>
+      <a href="#updates">更新资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">影迷社区</a>
+      <form class="search-form" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或标签" aria-label="搜索片名、类型或标签">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">宅男电影天堂网最新电影 · 樱桃主题片单</span>
+        <h1>快播电影<em>宅男电影天堂网最新电影</em>樱桃观影指南</h1>
+        <p class="lead">聚合快播电影、宅男电影天堂网最新电影与樱桃相关影视内容，按热度、类型与更新节奏整理成易查找、易比较的片单。页面提供搜索筛选、点赞收藏、评论互动与常见问题解答，帮助影迷在大量片源信息中快速定位想看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#updates">查看更新资讯</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div class="stat"><strong>128+</strong><span>整理片单条目</span></div>
+          <div class="stat"><strong>26</strong><span>本周更新主题</span></div>
+          <div class="stat"><strong>9.2</strong><span>影迷推荐指数</span></div>
+        </div>
+      </div>
+      <article class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="影院银幕前的观影场景，呼应快播电影与宅男电影天堂网最新电影推荐" loading="lazy" width="1200" height="750">
+        <div class="hero-card-body">
+          <h2>本周焦点：樱桃主题城市短片</h2>
+          <p>以樱桃为线索的短片合集，串联夏日、街巷与青春记忆，适合在宅男电影天堂网最新电影栏目中按主题连续观看。</p>
+          <div class="meta">
+            <span class="pill">剧情短片</span>
+            <span class="pill">城市记忆</span>
+            <span class="pill">高分推荐</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>快播电影精选片单</h2>
+          <p>从宅男电影天堂网最新电影的更新列表中筛选出樱桃、都市、悬疑与治愈方向的作品，按标签快速切换，卡片中的点赞与收藏会即时记录你的选择。</p>
+        </div>
+      </div>
+      <div class="tag-row" id="tagRow" role="group" aria-label="片单标签筛选">
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="樱桃">樱桃</button>
+        <button class="tag-btn" data-tag="都市">都市</button>
+        <button class="tag-btn" data-tag="悬疑">悬疑</button>
+        <button class="tag-btn" data-tag="治愈">治愈</button>
+        <button class="tag-btn" data-tag="动作">动作</button>
+      </div>
+      <div class="filter-bar">
+        <label for="keywordFilter">片单筛选</label>
+        <input id="keywordFilter" type="search" placeholder="输入片名、关键词或标签进行过滤">
+        <select id="sortSelect" aria-label="排序方式">
+          <option value="default">默认排序</option>
+          <option value="hot">按热度</option>
+          <option value="new">按更新时间</option>
+        </select>
+      </div>
+      <div class="grid grid-3" id="movieGrid">
+        <article class="card" data-tags="樱桃 治愈" data-hot="96" data-time="1">
+          <img class="card-img" src="https://images.unsplash.com/photo-1528821128474-27f963b062bf?auto=format&fit=crop&w=900&q=80" alt="新鲜樱桃特写，作为樱桃主题电影片单的视觉标识" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>樱桃午后：城市散步短片</h3>
+            <p>以一颗樱桃的酸甜为线索，记录午后街巷、旧书店与河岸散步。画面清爽，节奏舒缓，适合作为宅男电影天堂网最新电影中的轻量观影选择。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 96</span>
+              <button class="like-btn" data-count="128">点赞 128</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="都市 樱桃" data-hot="91" data-time="2">
+          <img class="card-img" src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="夜晚城市霓虹街景，对应都市樱桃电影推荐" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>霓虹樱桃巷</h3>
+            <p>都市夜归人与水果摊小店之间的相遇，悬念与温情并行。快播电影观众可按都市标签查看同类作品，适合喜欢夜景氛围与人物群像的影迷。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 91</span>
+              <button class="like-btn" data-count="96">点赞 96</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="悬疑 都市" data-hot="89" data-time="3">
+          <img class="card-img" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="暗调影院放映画面，对应悬疑电影更新栏目" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>午夜放映厅谜案</h3>
+            <p>围绕一盘失落的胶片展开推理，线索分布在影院走廊与老式放映机之间。宅男电影天堂网最新电影推荐中偏重氛围与反转的作品。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 89</span>
+              <button class="like-btn" data-count="74">点赞 74</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="动作 都市" data-hot="86" data-time="4">
+          <img class="card-img" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80" alt="电影场记板与摄影设备，对应动作电影片单" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>极速追缉：城市边缘</h3>
+            <p>高架桥、隧道与旧港区的追击场面紧凑，剪辑节奏明快。适合偏爱动作片的用户在快播电影频道中按更新时间追踪后续内容。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 86</span>
+              <button class="like-btn" data-count="63">点赞 63</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="治愈 樱桃" data-hot="84" data-time="5">
+          <img class="card-img" src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?auto=format&fit=crop&w=900&q=80" alt="阳光下的户外座位与绿植，对应治愈系电影推荐" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>果园来信</h3>
+            <p>一封未寄出的信连接三代人的果园记忆，樱桃采摘季成为故事转折点。情感表达克制，适合与家人或朋友一起观看并交流感受。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 84</span>
+              <button class="like-btn" data-count="58">点赞 58</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="悬疑 治愈" data-hot="82" data-time="6">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="电影院座椅与银幕光束，对应最新电影观看场景" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>零点后的银幕</h3>
+            <p>午夜场观众在散场后发现彼此被旧胶片带入同一段记忆。宅男电影天堂网最新电影栏目推荐的轻悬疑作品，适合喜欢慢热叙事的观众。</p>
+            <div class="card-foot">
+              <span class="pill">潮流热度 82</span>
+              <button class="like-btn" data-count="47">点赞 47</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的片单，请尝试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1100&q=80" alt="观众在影院挑选电影，对应快播电影选片指南" loading="lazy" width="1100" height="800">
+      <div>
+        <h2>如何高效使用宅男电影天堂网最新电影信息</h2>
+        <p>面对不断更新的电影信息，先明确观看目的，再按类型、年份与口碑筛选，会比漫无目的地浏览节省大量时间。快播电影的站点整理逻辑强调“先看标签、再看简介、最后核对更新时间”，这样既能减少误点，也能让片单更符合当下需求。</p>
+        <ul class="checklist">
+          <li>先确认自己偏好的类型，是轻松治愈、都市情感，还是悬疑反转。</li>
+          <li>使用页面顶部的搜索框，输入片名、演员或樱桃等主题词快速定位。</li>
+          <li>结合点赞数量与更新时间判断条目热度，避免只依赖单一标签。</li>
+          <li>收藏感兴趣的作品，后续可集中回看，减少重复搜索的成本。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>最新电影更新与观影解析</h2>
+          <p>整理本周快播电影、宅男电影天堂网最新电影相关话题，涵盖樱桃主题、都市影像与悬疑短片，帮助影迷了解内容变化与观看节奏。</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="影院银幕与观众，对应最新电影更新资讯" loading="lazy" width="1000" height="620">
+          <div class="card-body">
+            <h3>樱桃主题片单持续更新</h3>
+            <p>本周新增三部以樱桃为视觉核心的短片，分别聚焦夏日青春、果园记忆与夜间城市。片单在宅男电影天堂网最新电影栏目中同步整理，强调画面色彩与情绪节奏的搭配，适合周末集中观看。</p>
+            <div class="meta"><span class="pill">2026-12-03</span><span class="pill">片单更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=1000&q=80" alt="电影放映机与胶片，对应快播电影资源解析" loading="lazy" width="1000" height="620">
+          <div class="card-body">
+            <h3>快播电影选片思路解析</h3>
+            <p>对于时间有限的观众，优先查看简介中的“观看理由”与标签组合，再决定是否深入。都市题材偏重人物关系，悬疑题材偏重线索回收，动作题材则关注节奏与场面调度，理解这些差异能让筛选更准确。</p>
+            <div class="meta"><span class="pill">2026-12-02</span><span class="pill">观影解析</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=80" alt="爆米花与观影零食，对应宅男观影生活方式" loading="lazy" width="1000" height="620">
+          <div class="card-body">
+            <h3>宅家观影的节奏安排</h3>
+            <p>把短片与长片交错安排，既能保持注意力，也能避免审美疲劳。推荐先看治愈短片，再进入悬疑或动作作品，最后用樱桃主题内容收尾，形成完整的观看节奏。</p>
+            <div class="meta"><span class="pill">2026-12-01</span><span class="pill">观影方式</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=80" alt="演出与音乐现场氛围，对应城市电影文化" loading="lazy" width="1000" height="620">
+          <div class="card-body">
+            <h3>城市影像与电影文化观察</h3>
+            <p>城市不只是背景，也参与叙事。街巷、车站、旧书店与夜间灯光共同构成影片的质感。快播电影频道中的都市类条目更强调空间感，观众可以留意镜头语言与环境音带来的情绪变化。</p>
+            <div class="meta"><span class="pill">2026-11-29</span><span class="pill">文化观察</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>四步找到想看的电影</h2>
+          <p>把复杂的片源信息拆成简单步骤，从主题到片单，再到收藏与回看，形成清晰的选择路径。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>确定主题</h3>
+          <p>先用樱桃、都市、悬疑等关键词缩小范围，避免信息过载。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>核对简介</h3>
+          <p>阅读故事梗概与观看理由，确认内容是否符合当下的情绪需求。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>比较热度</h3>
+          <p>结合点赞、更新时间和标签组合，判断条目的综合推荐程度。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>收藏回看</h3>
+          <p>把感兴趣的条目加入收藏，稍后集中查看，形成个人片单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>围绕快播电影、宅男电影天堂网最新电影与樱桃主题片单，整理影迷常问的问题。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>快播电影片单和普通搜索结果有什么区别？</span><span>+</span></button>
+          <div class="faq-a">片单会按主题、类型与更新时间重新组织，并提供简介、标签和热度提示，比单纯按关键词罗列结果更容易比较，也更适合快速判断是否值得观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>如何筛选宅男电影天堂网最新电影中的樱桃主题内容？</span><span>+</span></button>
+          <div class="faq-a">点击页面中的“樱桃”标签，或在筛选框输入“樱桃”即可过滤。也可以结合治愈、都市等标签缩小范围，找到更贴近需求的条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>点赞和收藏的数据会发生变化吗？</span><span>+</span></button>
+          <div class="faq-a">点击卡片中的点赞按钮后数字会即时增加，再次点击可取消；收藏按钮会在选中与未选中之间切换，方便标记感兴趣的作品。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>页面中的更新资讯多久整理一次？</span><span>+</span></button>
+          <div class="faq-a">资讯板块按周整理，重点记录片单变化、主题观察与选片思路。具体日期会显示在每条资讯下方，便于判断内容的新鲜程度。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>影迷社区与留言互动</h2>
+          <p>分享你对快播电影片单、宅男电影天堂网最新电影更新或樱桃主题作品的看法。</p>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3 style="margin-top:0">发表你的观影短评</h3>
+          <form class="editor" id="commentForm">
+            <input id="commentName" type="text" placeholder="你的昵称" maxlength="20" required>
+            <textarea id="commentText" placeholder="写下你对片单或观影体验的看法" maxlength="300" required></textarea>
+            <div>
+              <button class="btn btn-primary" type="submit">发布评论</button>
+            </div>
+          </form>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0">最新留言</h3>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <strong>夜航船</strong>
+              <p>樱桃主题的几部短片色彩很统一，按标签筛选很方便。</p>
+              <small>2026-12-03</small>
+            </div>
+            <div class="comment">
+              <strong>胶片控</strong>
+              <p>希望后续能增加更多悬疑类条目，点赞功能很直观。</p>
+              <small>2026-12-02</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2>把喜欢的片单留到下一次</h2>
+          <p>通过收藏与点赞标记感兴趣的内容，回到页面即可快速找到之前的浏览线索。快播电影与宅男电影天堂网最新电影的相关整理会持续更新，欢迎常来看看。</p>
+        </div>
+        <div class="notice-actions">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>快播电影</h3>
+        <p>围绕快播电影、宅男电影天堂网最新电影与樱桃主题内容，提供片单整理、更新资讯和选片参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#featured">精选片单</a>
+        <a href="#guide">选片指南</a>
+        <a href="#updates">更新资讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <a href="#featured">樱桃主题</a>
+        <a href="#featured">都市电影</a>
+        <a href="#featured">悬疑短片</a>
+        <a href="#featured">治愈片单</a>
+      </div>
+      <div>
+        <h3>互动功能</h3>
+        <a href="#community">影迷留言</a>
+        <a href="#faq">问题解答</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 快播电影 · 宅男电影天堂网最新电影樱桃主题整理</span>
+      <span>内容仅作观影信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var tagRow=document.getElementById('tagRow');
+  var activeTag='全部';
+  var keywordInput=document.getElementById('keywordFilter');
+  var sortSelect=document.getElementById('sortSelect');
+  var emptyState=document.getElementById('emptyState');
+
+  function applyFilters(){
+    var kw=keywordInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=(card.textContent+' '+(card.getAttribute('data-tags')||'')).toLowerCase();
+      var tags=card.getAttribute('data-tags')||'';
+      var matchTag=(activeTag==='全部')||tags.indexOf(activeTag)>-1;
+      var matchKw=!kw||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyState.style.display=visible?'none':'block';
+  }
+
+  tagRow.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagRow.querySelectorAll('.tag-btn').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    activeTag=btn.getAttribute('data-tag');
+    applyFilters();
+  });
+
+  keywordInput.addEventListener('input',applyFilters);
+
+  sortSelect.addEventListener('change',function(){
+    var mode=sortSelect.value;
+    var sorted=cards.slice();
+    if(mode==='hot'){
+      sorted.sort(function(a,b){return (+b.dataset.hot)-(+a.dataset.hot);});
+    }else if(mode==='new'){
+      sorted.sort(function(a,b){return (+a.dataset.time)-(+b.dataset.time);});
+    }else{
+      sorted.sort(function(a,b){return (+a.dataset.time)-(+b.dataset.time);});
+    }
+    var grid=document.getElementById('movieGrid');
+    sorted.forEach(function(card){grid.appendChild(card);});
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('searchInput');
+    var kw=input.value.trim();
+    if(!kw){
+      showToast('请输入片名、类型或标签');
+      return;
+    }
+    document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+    keywordInput.value=kw;
+    applyFilters();
+    showToast('已为你筛选：'+kw);
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count--;
+        btn.textContent='点赞 '+count;
+        btn.setAttribute('data-count',count);
+      }else{
+        btn.classList.add('liked');
+        count++;
+        btn.textContent='已点赞 '+count;
+        btn.setAttribute('data-count',count);
+        showToast('感谢点赞，已记录你的偏好');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'已收藏':'收藏';
+      showToast(active?'已加入收藏，稍后可集中查看':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  document.getElementById('commentForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim();
+    var text=document.getElementById('commentText').value.trim();
+    if(!name||!text) return;
+    var list=document.getElementById('commentList');
+    var div=document.createElement('div');
+    div.className='comment';
+    var strong=document.createElement('strong');
+    strong.textContent=name;
+    var p=document.createElement('p');
+    p.textContent=text;
+    var small=document.createElement('small');
+    small.textContent='刚刚';
+    div.appendChild(strong);
+    div.appendChild(p);
+    div.appendChild(small);
+    list.insertBefore(div,list.firstChild);
+    document.getElementById('commentText').value='';
+    showToast('评论已发布');
+  });
+
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制本页链接并分享给朋友');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
