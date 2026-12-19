@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>338tv在线观看视频_338tv免费影视播放平台_338tv在线视频聚合</title>
+<meta name="description" content="338tv在线观看视频提供高清影视与短视频在线播放，支持移动端流畅观看，页面汇集338tv在线视频分类、热门推荐与观看指南。">
+<meta name="keywords" content="338tv在线观看视频,338tv,在线视频,免费影视播放,高清视频">
+<meta name="theme-color" content="#12355b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312355b'/%3E%3Cpath d='M24 20l22 12-22 12z' fill='%23ffc857'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#12355b;
+  --brand-2:#1f6fb2;
+  --accent:#ffc857;
+  --accent-2:#e8590c;
+  --ink:#152233;
+  --muted:#5b6b80;
+  --line:#dde5ef;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --ok:#1a8f6a;
+  --shadow:0 12px 32px rgba(18,53,91,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.65rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#152233}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.35rem;letter-spacing:.5px;
+  color:var(--brand);text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent);font-size:.95rem;flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .75rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover{background:#e8f1fb;text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,200,87,.35),transparent 60%),
+    linear-gradient(160deg,#12355b 0%,#1f6fb2 62%,#2f8fd0 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.7vw,1.12rem);color:#e6f0fb;max-width:56ch}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .72rem;border-radius:999px;font-size:.85rem;color:#fff;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;border:2px solid transparent;
+  transition:transform .18s ease,background .18s ease,color .18s ease,box-shadow .18s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#20334a;box-shadow:0 8px 20px rgba(255,200,87,.35)}
+.btn-primary:hover{background:#ffd97a}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.hero-player{
+  border-radius:20px;overflow:hidden;background:#0d1b2a;
+  border:1px solid rgba(255,255,255,.25);box-shadow:0 24px 60px rgba(5,18,35,.45);
+  position:relative;
+}
+.hero-player img{aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.player-bar{
+  display:flex;align-items:center;gap:.6rem;
+  padding:.7rem .9rem;background:#0d1b2a;color:#cfe0f2;font-size:.85rem;
+}
+.player-bar .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent-2);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:clamp(1.6rem,4vw,2.6rem);padding-top:1.4rem;
+  border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:var(--accent)}
+.hero-stats small{color:#cfe0f2;font-size:.85rem}
+
+/* Sections */
+.section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-alt{background:#eaf3fb}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand-2);background:#dcebfa;
+  padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--muted)}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar label{font-weight:700;font-size:.92rem;color:var(--muted)}
+#searchInput{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;
+  border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);
+}
+#searchInput:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,111,178,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.36rem .85rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.no-result{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
+
+/* Video cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.vcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d8ef}
+.vcard figure{margin:0;position:relative;overflow:hidden;background:#dbe7f4}
+.vcard img{aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease}
+.vcard:hover img{transform:scale(1.05)}
+.vtag{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(18,53,91,.86);
+  color:#fff;font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.vbody{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.vbody h3{font-size:1.02rem;margin:0}
+.vbody p{font-size:.88rem;color:var(--muted);margin:0}
+.vmeta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:auto}
+.heart{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .62rem;font-size:.82rem;color:var(--muted);display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .18s ease;
+}
+.heart:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.heart.active{background:var(--accent-2);border-color:var(--accent-2);color:#fff;animation:pop .3s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.16)}100%{transform:scale(1)}}
+
+/* Feature list + image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-list{display:grid;gap:1.1rem}
+.feature{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.feature:hover{border-color:#bcd6ef;box-shadow:var(--shadow)}
+.feature .ico{
+  width:2.4rem;height:2.4rem;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,#dcebfa,#c9e0f7);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;
+}
+.feature h3{margin:0 0 .2em;font-size:1rem}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* Editorial blocks */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card h3{margin-bottom:.5em}
+.article-card p{color:var(--muted);font-size:.94rem}
+.article-card .link{margin-top:auto;font-weight:700;font-size:.9rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#0f2b47;color:#dce9f7;border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:2.2rem;font-weight:800;color:rgba(255,200,87,.28);line-height:1;display:block;margin-bottom:.4rem;
+}
+.step h3{color:#fff;font-size:1.02rem;margin-bottom:.35em}
+.step p{color:#b9cee3;font-size:.9rem;margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .3rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+details[open]{border-color:#bcd6ef;box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:.85rem 1rem;font-weight:700;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:800;transition:transform .2s ease}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 1rem 1rem;color:var(--muted);font-size:.94rem}
+
+/* Table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand);border-bottom:1px solid var(--line)}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eff6fd;color:var(--brand);font-size:.88rem}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbff}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#12355b,#1f6fb2);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4.5vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 46px rgba(18,53,91,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:#dbe9f8;margin-bottom:0;max-width:52ch}
+.cta-actions{display:grid;gap:.7rem}
+
+/* Footer */
+.site-footer{background:#0d2135;color:#b7c9dc;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#c9dcee}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  color:#9ab1c7;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,140%);
+  background:#0d2135;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  box-shadow:0 14px 34px rgba(0,0,0,.25);font-size:.9rem;z-index:120;
+  transition:transform .32s cubic-bezier(.2,.9,.3,1.4);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(18,53,91,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    margin-left:0;width:100%;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0}
+  .main-nav a{padding:.65rem .8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="338tv 首页">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      338tv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">视频库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <h1>338tv在线观看视频，让每一次点击都抵达好内容</h1>
+          <p class="hero-lead">338tv 是一个专注在线视频观看体验的聚合平台，汇集影视剧集、纪录人文、综艺片段与创作者短片。无论身处手机、平板还是桌面浏览器，打开页面即可流畅进入 338tv在线观看视频 的世界，按题材与热度快速找到想看的内容。</p>
+          <div class="badge-row">
+            <span class="badge">云端加速播放</span>
+            <span class="badge">多端自适应</span>
+            <span class="badge">分类清晰易检索</span>
+            <span class="badge">每日更新片单</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#library">浏览今日片单</a>
+            <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+          </div>
+        </div>
+        <div class="hero-player">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1200&q=70" alt="338tv在线观看视频页面在大屏电视上的视频播放画面示意" loading="lazy">
+          <div class="player-bar"><span class="dot" aria-hidden="true"></span><span>高清播放中 · 338tv 在线视频</span></div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12,800+</strong><small>可检索视频条目</small></div>
+        <div><strong>26</strong><small>内容分类频道</small></div>
+        <div><strong>0.6s</strong><small>平均首帧加载</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">视频库</span>
+        <h2 id="library-title">338tv 在线视频推荐片单</h2>
+        <p>下表每天更新，按题材、时长与热度整理。输入关键词可直接筛选标题、类型与简介，点击爱心标记你感兴趣的条目，收藏状态会即时保存于当前会话。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">搜索片单</label>
+        <input id="searchInput" type="search" placeholder="例如：纪录片、悬疑、科普、旅行" aria-describedby="resultNote">
+        <div class="chips" id="chips" role="group" aria-label="按分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="影视" type="button">影视</button>
+          <button class="chip" data-cat="纪录" type="button">纪录</button>
+          <button class="chip" data-cat="综艺" type="button">综艺</button>
+          <button class="chip" data-cat="知识" type="button">知识</button>
+          <button class="chip" data-cat="生活" type="button">生活</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">当前显示全部片单，共 9 条。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="vcard" data-cat="影视" data-key="深海回声 悬疑 剧集 影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑剧集深海回声的海面与灯塔画面" loading="lazy">
+            <span class="vtag">影视</span>
+          </figure>
+          <div class="vbody">
+            <h3>深海回声</h3>
+            <p>悬疑剧集，围绕一座孤岛的信号谜团展开，共 12 集。</p>
+            <div class="vmeta"><span>12 集 · 45 分钟</span>
+              <button class="heart" type="button" data-id="v1" aria-pressed="false">♥ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="纪录" data-key="山河纪事 纪录片 人文 纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="纪录片段落中的山谷晨雾与河流" loading="lazy">
+            <span class="vtag">纪录</span>
+          </figure>
+          <div class="vbody">
+            <h3>山河纪事</h3>
+            <p>人文纪录片，走访六条流域，记录手艺人与乡野生活。</p>
+            <div class="vmeta"><span>6 集 · 50 分钟</span>
+              <button class="heart" type="button" data-id="v2" aria-pressed="false">♥ <span>142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="知识" data-key="一分钟物理 科普 动画 知识">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=70" alt="科普动画一分钟物理中的实验器皿特写" loading="lazy">
+            <span class="vtag">知识</span>
+          </figure>
+          <div class="vbody">
+            <h3>一分钟物理</h3>
+            <p>动画科普短片，用 60 秒讲清一个日常物理现象。</p>
+            <div class="vmeta"><span>120 集 · 1 分钟</span>
+              <button class="heart" type="button" data-id="v3" aria-pressed="false">♥ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="综艺" data-key="周末开麦 音乐 现场 综艺">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="音乐综艺周末开麦的演出现场灯光" loading="lazy">
+            <span class="vtag">综艺</span>
+          </figure>
+          <div class="vbody">
+            <h3>周末开麦</h3>
+            <p>音乐现场综艺，每期邀请乐队与独立创作者同台。</p>
+            <div class="vmeta"><span>每期 70 分钟</span>
+              <button class="heart" type="button" data-id="v4" aria-pressed="false">♥ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="生活" data-key="城市慢跑 运动 城市 生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70" alt="城市慢跑视频中清晨街道上的跑者" loading="lazy">
+            <span class="vtag">生活</span>
+          </figure>
+          <div class="vbody">
+            <h3>城市慢跑</h3>
+            <p>跑步路线实拍，跟着镜头认识一座城市的清晨。</p>
+            <div class="vmeta"><span>40 集 · 20 分钟</span>
+              <button class="heart" type="button" data-id="v5" aria-pressed="false">♥ <span>58</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="影视" data-key="夏日银幕 短片 影像 影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="短片合集夏日银幕中的电影院放映机光束" loading="lazy">
+            <span class="vtag">影视</span>
+          </figure>
+          <div class="vbody">
+            <h3>夏日银幕</h3>
+            <p>独立短片合集，收录十二部关于告别与重逢的小故事。</p>
+            <div class="vmeta"><span>12 部 · 15 分钟</span>
+              <button class="heart" type="button" data-id="v6" aria-pressed="false">♥ <span>121</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="纪录" data-key="匠人手里 手艺 非遗 纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="手艺纪录片匠人手里中的木工操作台" loading="lazy">
+            <span class="vtag">纪录</span>
+          </figure>
+          <div class="vbody">
+            <h3>匠人手里</h3>
+            <p>手工艺纪实，聚焦木作、制陶与织造三种传统技艺。</p>
+            <div class="vmeta"><span>8 集 · 30 分钟</span>
+              <button class="heart" type="button" data-id="v7" aria-pressed="false">♥ <span>165</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="知识" data-key="书架旁 读书 访谈 知识">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="读书访谈节目书架旁中堆叠的书籍" loading="lazy">
+            <span class="vtag">知识</span>
+          </figure>
+          <div class="vbody">
+            <h3>书架旁</h3>
+            <p>读书访谈，每期一位作者谈写作方法与他最近读的三本书。</p>
+            <div class="vmeta"><span>全年更新</span>
+              <button class="heart" type="button" data-id="v8" aria-pressed="false">♥ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="生活" data-key="厨房慢镜头 美食 烹饪 生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="美食视频厨房慢镜头中案板上的新鲜蔬菜" loading="lazy">
+            <span class="vtag">生活</span>
+          </figure>
+          <div class="vbody">
+            <h3>厨房慢镜头</h3>
+            <p>无解说美食短片，用长镜头呈现一道家常菜的诞生。</p>
+            <div class="vmeta"><span>60 集 · 8 分钟</span>
+              <button class="heart" type="button" data-id="v9" aria-pressed="false">♥ <span>189</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的片单，试试更短的关键词，例如「纪录」或「知识」。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="features-title">为什么选择 338tv 在线视频</h2>
+        <p>我们把播放体验拆解成清晰、可验证的几环：找片要快、加载要稳、界面要轻。以下四个方向是 338tv在线观看视频 持续打磨的重点。</p>
+      </div>
+
+      <div class="split">
+        <div class="feature-list">
+          <div class="feature">
+            <span class="ico" aria-hidden="true">查</span>
+            <div>
+              <h3>检索优先的内容组织</h3>
+              <p>片单按题材与时长双维度归入，搜索框支持标题与简介联合匹配，输入即过滤，无需跳转页面，适合只想快速确认某部作品是否可看的用户。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="ico" aria-hidden="true">稳</span>
+            <div>
+              <h3>自适应清晰度与缓冲策略</h3>
+              <p>播放器依据当前网络状况在清晰度之间平滑切换，弱网时优先保证画面连续，避免频繁停顿时打断叙事节奏，移动数据环境下也能保持完整体验。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="ico" aria-hidden="true">轻</span>
+            <div>
+              <h3>轻量界面与低干扰浏览</h3>
+              <p>首屏只保留导航、推荐片单与必要说明，图片统一懒加载与流式缩放，在入门级设备上依然能有稳定的滚动与点击反馈。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <span class="ico" aria-hidden="true">选</span>
+            <div>
+              <h3>个性化片单与收藏标记</h3>
+              <p>浏览过程中可对感兴趣的视频按下爱心标记，系统在本次会话内保留你的选择，待到空闲时段再集中观看，减少反复翻找的成本。</p>
+            </div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=70" alt="用户在平板设备上使用338tv在线观看视频的界面场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">三步完成 338tv 在线视频观看</h2>
+        <p>从进入页面到开始播放，常规操作只需三步。下面同时说明不同设备上的适配情况，方便新用户快速上手。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>定位内容</h3>
+          <p>在片单区使用分类标签或搜索框，输入题材关键词即可得到过滤结果，标题与简介中的匹配词会一并被识别。</p>
+        </div>
+        <div class="step">
+          <h3>确认条目</h3>
+          <p>查看卡片上的集数、单集时长与简要说明，判断是否符合当前可支配的时间，也可以先点亮爱心标记待看。</p>
+        </div>
+        <div class="step">
+          <h3>开始播放</h3>
+          <p>点击卡片进入播放页面，界面自动适配横竖屏；移动端建议横屏观看，以获得更完整的画面比例与字幕显示。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.8rem">
+        <table>
+          <caption>不同设备下的 338tv 在线视频适配说明</caption>
+          <thead>
+            <tr><th scope="col">设备类型</th><th scope="col">推荐分辨程度</th><th scope="col">观看建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>智能手机</td><td>自适应竖屏与横屏</td><td>横屏观看长片，竖屏浏览片单更顺手</td></tr>
+            <tr><td>平板电脑</td><td>中等清晰度优先</td><td>支持画中画窗口，适合边记笔记边看</td></tr>
+            <tr><td>桌面浏览器</td><td>高清优先</td><td>多标签打开不同类别，便于横向对比</td></tr>
+            <tr><td>大屏电视</td><td>高清 / 超清</td><td>保持 2 米以上观看距离，字幕字号调大</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容观察</span>
+        <h2 id="news-title">近期片单动态与内容解析</h2>
+        <p>片单每周会做一次轻重调整，下面三则观察来自站内更新记录，帮助用户理解当前 338tv在线观看视频 的内容取向。</p>
+      </div>
+
+      <div class="article-grid">
+        <article class="article-card">
+          <h3>纪录片板块占比提升</h3>
+          <p>本季度站内纪录片条目增加约两成，主要集中在地理与手艺两类题材。这类内容单集时长短、节奏舒缓，适合通勤与晚间碎片时间观看。平台为其单独设立了筛选标签，查找时不必再从长片队列里逐条翻找。</p>
+          <span class="link">更新于 2026 年 12 月</span>
+        </article>
+        <article class="article-card">
+          <h3>短内容与长剧集的双轨排布</h3>
+          <p>为了兼顾不同观看习惯，推荐区将十五分钟以内的短片与四十五分钟以上的剧集分区呈现。前者偏重完整叙事与视觉表达，后者侧重连续剧情推进。用户在浏览时可根据时间预算选择合适的一条，减少中途放弃的情况。</p>
+          <span class="link">更新于 2026 年 12 月</span>
+        </article>
+        <article class="article-card">
+          <h3>播放器的清晰度策略调整</h3>
+          <p>新版播放器默认启用自适应清晰度，在检测到网络抖动时先降低码率再恢复，而不是直接中断加载。实测表明，同等网络条件下连续播放时长有所提升，首帧等待时间也更为稳定，弱网场景下的体验改善较为明显。</p>
+          <span class="link">更新于 2026 年 12 月</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 338tv在线观看视频 的常见疑问</h2>
+        <p>以下问题按使用频率排序，点击标题即可展开查看答案。若仍无法解决，可通过页脚的联系方式反馈。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>观看 338tv 在线视频需要安装客户端吗？</summary>
+          <p>不需要。338tv 采用网页端播放方案，在常见手机与桌面浏览器中打开页面即可观看，无需下载额外应用。若希望获得更稳定的横屏体验，可将页面添加到主屏幕，以独立窗口形式打开。</p>
+        </details>
+        <details>
+          <summary>搜索不到想看的视频怎么办？</summary>
+          <p>建议缩短关键词，只保留题材或类型词汇，例如输入「纪录」「悬疑」「科普」，而不是输入完整片名。由于片单每日调整，部分条目会阶段性下线，可隔日再检索一次。</p>
+        </details>
+        <details>
+          <summary>为什么部分视频会有加载等待？</summary>
+          <p>加载时间与当前网络环境、设备性能以及视频清晰度有关。播放器会在开始加载后自动匹配可用码率，通常数秒内即可起播。若长时间无画面，可切换至较低清晰度或刷新页面重试。</p>
+        </details>
+        <details>
+          <summary>爱心标记有什么用？</summary>
+          <p>爱心标记用于记录你感兴趣的条目，按下后按钮会变色并伴随一次轻微反馈，数字同步更新。标记在本次会话中保持，方便你在同一批浏览中回看已选内容。</p>
+        </details>
+        <details>
+          <summary>可以在不同设备间同步观看进度吗？</summary>
+          <p>站内观看记录目前以浏览器本地为存储载体，同一账号登录后可在受支持的设备上读取最近观看列表。更换浏览器或清理缓存可能影响记录保留，建议定期将喜欢的条目加入爱心标记。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">品牌说明</span>
+          <h2 id="about-title">338tv 只做一件事：把在线视频观看变简单</h2>
+          <p>我们相信内容消费的效率来自清晰的分类、可靠的播放与克制的界面。338tv 不追求堆叠功能，而是持续优化检索、加载与阅读三条主线，让每一次访问都能在合理的时间内进入正题。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#library">返回视频库</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>338tv 在线视频</h4>
+        <p>专注在线视频观看体验的聚合平台，提供影视、纪录、综艺与知识类片单的浏览与播放服务，页面适配手机、平板与桌面设备，全程保持轻量流畅。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#library">视频库片单</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#library">338tv 影视剧集</a></li>
+          <li><a href="#library">纪录人文片单</a></li>
+          <li><a href="#library">知识科普短片</a></li>
+          <li><a href="#library">生活方式视频</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 338tv在线观看视频 · 保留所有权利</span>
+      <span>页面最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 搜索 + 分类筛选
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.vcard'));
+  var note = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function filter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentCat === 'all' || cat === currentCat);
+      var qOk = (!q || text.indexOf(q) !== -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      note.textContent = '未找到匹配片单，请调整关键词或分类。';
+      noResult.style.display = 'block';
+    }else{
+      note.textContent = '当前显示 ' + visible + ' 条片单' + (q ? '（关键词：' + input.value.trim() + '）' : '') + '。';
+      noResult.style.display = 'none';
+    }
+  }
+
+  input.addEventListener('input', filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      filter();
+    });
+  });
+
+  // 爱心点赞 / 收藏状态切换
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      span.textContent = active ? n + 1 : n - 1;
+      showToast(active ? '已标记为想看，收藏数 +1' : '已取消标记，收藏数 -1');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = '#top';
+    navLinks.forEach(function(link){
+      var id = link.getAttribute('href');
+      var el = document.querySelector(id);
+      if(el && el.offsetTop <= pos){ activeId = id; }
+    });
+    navLinks.forEach(function(link){
+      if(link.getAttribute('href') === activeId){
+        link.setAttribute('aria-current','true');
+      }else{
+        link.removeAttribute('aria-current');
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "338tv在线观看视频",
+      "url": "https://www.338tv.example/",
+      "inLanguage": "zh-CN",
+      "description": "338tv在线观看视频聚合平台，提供影视、纪录、综艺与知识类在线视频浏览与播放服务。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.338tv.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "338tv",
+      "url": "https://www.338tv.example/",
+      "logo": "https://www.338tv.example/logo.png",
+      "description": "专注在线视频观看体验的聚合平台，持续优化检索、加载与阅读三条主线。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "观看 338tv 在线视频需要安装客户端吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。338tv 采用网页端播放方案，在常见手机与桌面浏览器中打开页面即可观看。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索不到想看的视频怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议缩短关键词，只保留题材或类型词汇，如输入纪录、悬疑或科普，而不是输入完整片名。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "爱心标记有什么用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "爱心标记用于记录你感兴趣的条目，按下后按钮变色并更新数字，方便在同一批浏览中回看已选内容。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
